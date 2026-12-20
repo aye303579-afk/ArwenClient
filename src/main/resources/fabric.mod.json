@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "arwenclient",
+  "version": "0.1.0",
+  "name": "ArwenClient",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.arwenclient.ArwenClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}
